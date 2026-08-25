@@ -1,0 +1,45 @@
+{
+  "name": "void-blue",
+  "displayName": "Void Blue — Accessible Dark Theme",
+  "description": "A high-contrast, distraction-free theme with Focus Mode and solid-bar diagnostics, built for low-vision developers.",
+  "version": "1.0.0",
+  "publisher": "ashcodes69",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": ["Themes", "Other"],
+  "main": "./extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Void Blue",
+        "uiTheme": "vs-dark",
+        "path": "./themes/void-blue-color-theme.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "voidBlue.toggleFocusMode",
+        "title": "Void Blue: Toggle Focus Mode"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "voidBlue.toggleFocusMode",
+        "key": "ctrl+alt+f",
+        "mac": "cmd+alt+f"
+      }
+    ],
+    "configuration": {
+      "title": "Void Blue",
+      "properties": {
+        "voidBlue.dimOpacity": {
+          "type": "string",
+          "default": "0.2",
+          "description": "How faint the out-of-focus code becomes in Focus Mode (0 = invisible, 1 = full brightness)."
+        }
+      }
+    }
+  }
+}

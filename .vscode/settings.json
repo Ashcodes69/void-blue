@@ -1,0 +1,18 @@
+{
+  "workbench.colorTheme": "Void Blue",
+  "editor.fontSize": 18,
+  "editor.lineHeight": 30,
+  "editor.letterSpacing": 0.4,
+  "editor.minimap.enabled": false,
+  "editor.renderLineHighlight": "all",
+  "editor.cursorWidth": 3,
+  "editor.cursorBlinking": "solid",
+  "editor.guides.indentation": true,
+  "editor.guides.highlightActiveIndentation": true,
+  "editor.guides.bracketPairs": true,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.renderWhitespace": "none",
+  "breadcrumbs.enabled": false,
+  "workbench.activityBar.location": "top",
+  "window.zoomLevel": 1
+}
